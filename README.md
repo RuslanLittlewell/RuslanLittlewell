@@ -17,6 +17,7 @@
 ---
 
 ##  About me
+lost access git: https://github.com/MrLittlewell
 
 Senior Frontend Developer with **8 years of commercial experience** building production-scale web applications for enterprise media, healthcare, and B2B clients.
 
